@@ -8,7 +8,7 @@ This file covers what's specific to onboarding.
 ## What onboarding is
 
 The shared guided-tour and help-panel engine, published as
-`@system-b90/onboarding` to GitHub Packages. Consumed by bluz (and any app that
+`@ramot-systems-inc/onboarding` to GitHub Packages. Consumed by bluz (and any app that
 wants tours). Extracted from bluz's `ui/src/components/onboarding/`.
 
 ## The one rule

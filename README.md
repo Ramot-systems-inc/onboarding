@@ -1,4 +1,4 @@
-# @system-b90/onboarding
+# @ramot-systems-inc/onboarding
 
 An in-house guided-tour and help-panel engine for MUI apps: an anchor registry,
 a step runner with a spotlight overlay, and a persistent help drawer.
@@ -6,13 +6,20 @@ a step runner with a spotlight overlay, and a persistent help drawer.
 **Generic by construction.** Nothing here knows what a curriculum, a syllabus or
 a cut is. It imports `react` and `@mui/material` only, extracted from Bluz's
 `ui/src/components/onboarding/` the same way
-[`@system-b90/command-palette`](https://github.com/System-B90/command-palette)
+[`@ramot-systems-inc/command-palette`](https://github.com/System-B90/command-palette)
 was extracted before it.
 
 ## Install
 
+Published to GitHub Packages. Route the scope there in `.npmrc` (token needs `read:packages`):
+
+```ini
+@ramot-systems-inc:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
 ```bash
-npm install @system-b90/onboarding
+npm install @ramot-systems-inc/onboarding
 ```
 
 ## Quick Start
@@ -20,8 +27,8 @@ npm install @system-b90/onboarding
 ```tsx
 // 1. Mount the provider once, above everything that contributes a tour or an
 //    anchor, with the language you want.
-import { OnboardingProvider } from "@system-b90/onboarding";
-import { HE_LABELS } from "@system-b90/onboarding/he";
+import { OnboardingProvider } from "@ramot-systems-inc/onboarding";
+import { HE_LABELS } from "@ramot-systems-inc/onboarding/he";
 
 <OnboardingProvider labels={HE_LABELS} storageNamespace="myapp">
     {children}
@@ -30,14 +37,14 @@ import { HE_LABELS } from "@system-b90/onboarding/he";
 
 ```tsx
 // 2. Mark the things a tour points at.
-import { useTourAnchor } from "@system-b90/onboarding";
+import { useTourAnchor } from "@ramot-systems-inc/onboarding";
 
 <Tabs ref={useTourAnchor("gantt.tabs")} />;
 ```
 
 ```tsx
 // 3. Contribute the tour from the component that owns that screen.
-import { useTour } from "@system-b90/onboarding";
+import { useTour } from "@ramot-systems-inc/onboarding";
 
 const TOUR = {
     id: "gantt.intro",
@@ -59,7 +66,7 @@ useTour(TOUR);
 
 ```tsx
 // 4. Give returning users a way back in.
-import { HelpButton } from "@system-b90/onboarding";
+import { HelpButton } from "@ramot-systems-inc/onboarding";
 ```
 
 ## The model
@@ -120,8 +127,8 @@ seen — a tour the user walked out of does not ambush them next session.
 Two tables ship, one per subpath — import exactly one:
 
 ```tsx
-import { EN_LABELS } from "@system-b90/onboarding/en";
-import { HE_LABELS } from "@system-b90/onboarding/he";
+import { EN_LABELS } from "@ramot-systems-inc/onboarding/en";
+import { HE_LABELS } from "@ramot-systems-inc/onboarding/he";
 ```
 
 Re-word individual strings with `withLabelOverrides(HE_LABELS, { … })` rather
