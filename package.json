@@ -1,11 +1,11 @@
 {
-    "name": "@system-b90/onboarding",
+    "name": "@ramot-systems-inc/onboarding",
     "version": "0.1.0",
     "description": "In-house guided-tour and help-panel engine for MUI apps: anchor registry, step runner with spotlight overlay, and a persistent help drawer",
     "license": "UNLICENSED",
     "repository": {
         "type": "git",
-        "url": "https://github.com/System-B90/onboarding.git"
+        "url": "git+https://github.com/Ramot-systems-inc/onboarding.git"
     },
     "publishConfig": {
         "registry": "https://npm.pkg.github.com"
