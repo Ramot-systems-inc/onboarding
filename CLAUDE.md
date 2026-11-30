@@ -2,7 +2,7 @@
 
 Org-wide conventions (repo list, Hive-org boundary, package scopes, git workflow, commit
 format, CI secrets) live in
-[System-B90/.github CLAUDE.md](https://github.com/System-B90/.github/blob/main/CLAUDE.md).
+[Ramot-systems-inc/.github CLAUDE.md](https://github.com/Ramot-systems-inc/.github/blob/main/CLAUDE.md).
 This file covers what's specific to onboarding.
 
 ## What onboarding is

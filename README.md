@@ -6,7 +6,7 @@ a step runner with a spotlight overlay, and a persistent help drawer.
 **Generic by construction.** Nothing here knows what a curriculum, a syllabus or
 a cut is. It imports `react` and `@mui/material` only, extracted from Bluz's
 `ui/src/components/onboarding/` the same way
-[`@ramot-systems-inc/command-palette`](https://github.com/System-B90/command-palette)
+[`@ramot-systems-inc/command-palette`](https://github.com/Ramot-systems-inc/command-palette)
 was extracted before it.
 
 ## Install
