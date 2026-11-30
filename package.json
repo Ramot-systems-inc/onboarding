@@ -1,6 +1,6 @@
 {
     "name": "@ramot-systems-inc/onboarding",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "In-house guided-tour and help-panel engine for MUI apps: anchor registry, step runner with spotlight overlay, and a persistent help drawer",
     "license": "UNLICENSED",
     "repository": {
