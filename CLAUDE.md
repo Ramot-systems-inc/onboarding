@@ -48,6 +48,6 @@ from TSDoc comments in `src/` and is gitignored — never hand-edit it.
 ## Git
 
 Commit format: `Vibe-<PastTenseVerb> <description>` (e.g. `Vibe-Fixed`, `Vibe-Added`). No
-`feat:`/`fix:`/`chore:` prefixes. Never commit directly to `main`/`master` — feature
-branch + PR. Bump the package version deliberately before publishing — consumers pin
+`feat:`/`fix:`/`chore:` prefixes. Changes that add no new feature may be
+committed and pushed directly to `main`/`master`; new features go on a feature branch + PR. Bump the package version deliberately before publishing — consumers pin
 exact versions.
